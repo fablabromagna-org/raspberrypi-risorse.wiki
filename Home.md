@@ -6,4 +6,4 @@ Welcome to the raspberrypi-risorse wiki!
 
 # Raspbian
 
-*  OpenCV: installazione da sorgenti
+*  [OpenCV](https://github.com/fablabromagna-org/raspberrypi-risorse/wiki/OpenCV): installazione da sorgenti
