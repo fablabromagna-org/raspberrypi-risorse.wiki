@@ -1,3 +1,5 @@
+#Installazione OpenCV 3 da sorgenti
+
 La versione di OpenCV contenuta nei repository raspbian è un po' datata (2.2) quindi per poter sfruttare le vesioni più recenti è necessario compilare la libreria dai sorgenti.
 
 Abbiamo compilato con successo opencv-3.3 su raspbian stretch utilizzando queste due guide:
